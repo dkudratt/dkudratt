@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Daniel Kudratt
 
-<!--
-**dkudratt/dkudratt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Property claims and client success professional based in Middle Tennessee.
 
-Here are some ideas to get you started:
+- Multi-state catastrophe adjusting with State Farm: 600+ residential property claims closed, including large-loss and represented claims
+- More than a decade in regulated banking at Fifth Third, SunTrust, and Bank of America
+- Licensed adjuster (Florida, Texas) | NPN 974442 | Xactimate estimating
+- Situational Leadership® and DiSC® certified
+- Coursework toward a BA in Interdisciplinary Studies (Political Science / Pre-Law), Liberty University
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Open to
+
+Property claims, customer success, and client relationship roles, remote or in Middle Tennessee.
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/danielkudratt) · [Email](mailto:DKudratt@icloud.com)
